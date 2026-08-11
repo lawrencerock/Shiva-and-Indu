@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Invitation | Groom & Bride</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Cinzel:wght@400;600;700&family=Great+Vibes&family=Noto+Sans+Telugu:wght@400;600&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="petals-container"></div>
+
+    <audio id="wedding-audio" loop>
+        <source src="audio/wedding-music.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <button id="music-toggle" class="floating-music-btn hidden" aria-label="Toggle Music">
+        <span class="music-icon">🎵</span>
+    </button>
+
+    <!-- 1. HERO SECTION -->
+    <section id="hero" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="cross-icon">✝</div>
+            <p class="subtitle">Together with their families</p>
+            <h1 class="main-title">Wedding Invitation</h1>
+            
+            <div class="couple-hero-names">
+                <span id="hero-groom-name">Groom Name</span>
+                <span class="ampersand">&</span>
+                <span id="hero-bride-name">Bride Name</span>
+            </div>
+
+            <div class="bible-verse-mini">
+                <p>"Therefore what God has joined together, let no one separate."</p>
+                <span>— Mark 10:9</span>
+            </div>
+
+            <button id="open-invitation-btn" class="btn btn-primary btn-gold-glow">
+                ✨ Open Invitation ✨
+            </button>
+        </div>
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <div id="main-content" class="main-content hidden">
+
+        <nav id="navbar" class="navbar">
+            <div class="nav-container">
+                <a href="#hero" class="nav-brand" id="nav-initials">✝ Wedding</a>
+                <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#couple" class="nav-link">Couple</a></li>
+                    <li><a href="#invitation" class="nav-link">Invitation</a></li>
+                    <li><a href="#date-time" class="nav-link">Date & Time</a></li>
+                    <li><a href="#venue" class="nav-link">Venue</a></li>
+                    <li><a href="#events" class="nav-link">Events</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- 2. GROOM & BRIDE SECTION -->
+        <section id="couple" class="section-padding">
+            <div class="container text-center reveal">
+                <span class="section-tag">The Happy Couple</span>
+                <h2 class="section-heading">Groom & Bride</h2>
+                <div class="ornamental-divider">🌸 ✝ 🌸</div>
+                
+                <div class="couple-container">
+                    <div class="profile-card">
+                        <div class="image-frame">
+                            <img src="images/groom.jpg" alt="Groom Image" onerror="this.src='https://via.placeholder.com/300x300/f5efe6/6b1d2f?text=Groom';">
+                        </div>
+                        <h3 class="profile-name" id="profile-groom-name">Groom Name</h3>
+                        <p class="profile-role">The Groom</p>
+                    </div>
+
+                    <div class="couple-divider-badge">
+                        <span class="badge-icon">✝</span>
+                        <span class="badge-text">Together in Christ</span>
+                        <span class="badge-rings">💍</span>
+                    </div>
+
+                    <div class="profile-card">
+                        <div class="image-frame">
+                            <img src="images/bride.jpg" alt="Bride Image" onerror="this.src='https://via.placeholder.com/300x300/f5efe6/6b1d2f?text=Bride';">
+                        </div>
+                        <h3 class="profile-name" id="profile-bride-name">Bride Name</h3>
+                        <p class="profile-role">The Bride</p>
+                    </div>
+                </div>
+
+                <div class="journey-quote-card">
+                    <p class="journey-quote">"Two hearts, one faith, one beautiful journey, joined together by God's grace."</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. BIBLE VERSE SECTION -->
+        <section class="section-padding bible-section-bg">
+            <div class="container text-center reveal">
+                <div class="verse-card glow-effect">
+                    <div class="cross-icon-small">✝</div>
+                    <blockquote class="english-verse">
+                        "Therefore what God has joined together, let no one separate."
+                    </blockquote>
+                    <blockquote class="telugu-verse">
+                        "కాబట్టి దేవుడు జతపరచినవారిని మనుష్యుడు వేరుపరచకూడదు."
+                    </blockquote>
+                    <cite class="verse-reference">— Mark / మార్కు 10:9</cite>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. INVITATION DETAILS -->
+        <section id="invitation" class="section-padding">
+            <div class="container reveal">
+                <div class="text-center">
+                    <span class="section-tag">Solemnization</span>
+                    <h2 class="section-heading">With the Blessings of God</h2>
+                    <div class="ornamental-divider">🌸 ✝ 🌸</div>
+                </div>
+
+                <div class="family-details-grid">
+                    <div class="family-card">
+                        <h3 class="family-title">Groom's Family</h3>
+                        <p class="family-text"><strong>Parents:</strong> <span id="groom-parents">Mr. & Mrs. Groom's Father Name</span></p>
+                        <p class="family-text telugu-text">శ్రీమతి మరియు శ్రీ వరుడి తండ్రి గారి కుటుంబం</p>
+                        <p class="residence-text" id="groom-residence">📍 Residence Details / City</p>
+                    </div>
+
+                    <div class="family-card">
+                        <h3 class="family-title">Bride's Family</h3>
+                        <p class="family-text"><strong>Parents:</strong> <span id="bride-parents">Mr. & Mrs. Bride's Father Name</span></p>
+                        <p class="family-text telugu-text">శ్రీమతి మరియు శ్రీ వధువు తండ్రి గారి కుటుంబం</p>
+                        <p class="residence-text" id="bride-residence">📍 Residence Details / City</p>
+                    </div>
+                </div>
+
+                <div class="invitation-message-box">
+                    <p class="invitation-text-en">
+                        Cordially request the pleasure of your company at the Holy Matrimony of their beloved children and to solicit your prayers and blessings.
+                    </p>
+                    <p class="invitation-text-te telugu-text">
+                        మా కుమారుడు మరియు కుమార్తె వివాహ మహోత్సవ శుభ ముహూర్తమునకు మిమ్ములను దైవసన్నిధిలో ప్రేమతో ఆహ్వానించుచున్నాము.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. DATE & TIME -->
+        <section id="date-time" class="section-padding date-section-bg">
+            <div class="container text-center reveal">
+                <span class="section-tag">Mark Your Calendar</span>
+                <h2 class="section-heading">Date & Time</h2>
+                <div class="ornamental-divider">🌸 ✝ 🌸</div>
+
+                <div class="date-card-hero">
+                    <div class="date-month" id="wedding-month-year">AUGUST 2026</div>
+                    <div class="date-number" id="wedding-date-num">27</div>
+                    <div class="date-time-info">
+                        <p class="weekday-badge" id="wedding-day-name">Thursday</p>
+                        <p class="time-badge">⏰ <span id="wedding-time-display">10:00 AM</span></p>
+                    </div>
+                </div>
+
+                <div id="countdown-container" class="countdown-wrapper">
+                    <div class="timer-box"><span id="days">00</span><p>Days</p></div>
+                    <div class="timer-box"><span id="hours">00</span><p>Hours</p></div>
+                    <div class="timer-box"><span id="minutes">00</span><p>Minutes</p></div>
+                    <div class="timer-box"><span id="seconds">00</span><p>Seconds</p></div>
+                </div>
+
+                <div id="wedding-today-msg" class="hidden">
+                    <h3 style="color: var(--primary-wine); font-family: var(--font-heading);">Today is the Wedding Day ❤️</h3>
+                </div>
+
+                <div class="action-buttons-wrap">
+                    <button id="save-date-btn" class="btn btn-secondary">📅 Save The Date</button>
+                    <button id="share-btn" class="btn btn-secondary">🔗 Share Invitation</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. VENUE -->
+        <section id="venue" class="section-padding">
+            <div class="container reveal">
+                <div class="text-center">
+                    <span class="section-tag">Location</span>
+                    <h2 class="section-heading">Wedding Venue</h2>
+                    <div class="ornamental-divider">🌸 ✝ 🌸</div>
+                </div>
+
+                <div class="venue-card">
+                    <div class="venue-icon">⛪</div>
+                    <h3 class="venue-name" id="venue-title">St. Paul's Cathedral / Church Name</h3>
+                    <p class="venue-address" id="venue-address-text">
+                        Church Street, Village/Town,<br>
+                        District, State - PIN Code
+                    </p>
+                    <button id="maps-btn" class="btn btn-primary">📍 View Location on Google Maps</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. EVENTS -->
+        <section id="events" class="section-padding date-section-bg">
+            <div class="container reveal">
+                <div class="text-center">
+                    <span class="section-tag">Schedule</span>
+                    <h2 class="section-heading">Wedding Events</h2>
+                    <div class="ornamental-divider">🌸 ✝ 🌸</div>
+                </div>
+
+                <div class="timeline">
+                    <div class="timeline-item left">
+                        <div class="timeline-icon">✝</div>
+                        <div class="timeline-content">
+                            <h3>Holy Matrimony Service</h3>
+                            <p class="event-time">🗓️ 27 August 2026 | ⏰ 10:00 AM</p>
+                            <p>The sacred marriage ceremony including worship, solemnizing vows, and divine blessing.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item right">
+                        <div class="timeline-icon">🥂</div>
+                        <div class="timeline-content">
+                            <h3>Wedding Reception</h3>
+                            <p class="event-time">🗓️ 27 August 2026 | ⏰ 12:30 PM Onwards</p>
+                            <p>Join us for a joyful celebration and fellowship lunch together with family and friends.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. INVITATION MESSAGE -->
+        <section class="section-padding">
+            <div class="container text-center reveal">
+                <div class="message-card">
+                    <span class="section-tag">Warm Welcome</span>
+                    <h2 class="section-heading">Your Presence Is Our Blessing</h2>
+                    <div class="ornamental-divider">🌸 ✝ 🌸</div>
+
+                    <p class="english-invitation">
+                        "With hearts full of gratitude to God, we joyfully invite you to celebrate this beautiful beginning of our life together. Your presence, prayers, and blessings will make our special day even more meaningful."
+                    </p>
+                    <hr class="card-divider">
+                    <p class="telugu-invitation telugu-text">
+                        "దేవుని కృపను బట్టి మేము ప్రారంభించబోవు ఈ నూతన దాంపత్య జీవితము కొరకు మిమ్ములను సంతోషముతో ఆహ్వానించుచున్నాము. మీ ప్రార్థనలు, ఆశీర్వాదాలు మాకు ఎంతో అమూల్యమైనవి."
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. PHOTO GALLERY -->
+        <section id="gallery" class="section-padding date-section-bg">
+            <div class="container reveal">
+                <div class="text-center">
+                    <span class="section-tag">Memories</span>
+                    <h2 class="section-heading">Photo Gallery</h2>
+                    <div class="ornamental-divider">🌸 ✝ 🌸</div>
+                </div>
+
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="images/groom.jpg" alt="Groom Photo" class="gallery-img" onerror="this.src='https://via.placeholder.com/400x500/f5efe6/6b1d2f?text=Groom';">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/bride.jpg" alt="Bride Photo" class="gallery-img" onerror="this.src='https://via.placeholder.com/400x500/f5efe6/6b1d2f?text=Bride';">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/couple.jpg" alt="Couple Photo" class="gallery-img" onerror="this.src='https://via.placeholder.com/400x500/f5efe6/6b1d2f?text=Couple';">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/family.jpg" alt="Family Photo" class="gallery-img" onerror="this.src='https://via.placeholder.com/400x500/f5efe6/6b1d2f?text=Family';">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div id="lightbox" class="lightbox">
+            <span class="lightbox-close">&times;</span>
+            <button class="lightbox-prev">&#10094;</button>
+            <button class="lightbox-next">&#10095;</button>
+            <img class="lightbox-content" id="lightbox-img" alt="Enlarged gallery view">
+        </div>
+
+        <!-- 16. CLOSING SECTION -->
+        <section class="section-padding text-center final-section-bg">
+            <div class="container reveal">
+                <div class="final-cross">✝</div>
+                <h2 class="final-heading">Thank You For Being A Part Of Our Joy</h2>
+                <p class="prayer-request">"Please continue to keep us in your prayers."</p>
+                <div class="love-sign">
+                    ❤️ With Love<br>
+                    <strong id="closing-couple-names">Groom Name & Bride Name</strong>
+                </div>
+                <p class="blessing-text">God Bless You</p>
+            </div>
+        </section>
+
+        <footer class="site-footer">
+            <div class="container text-center">
+                <p>Made with ❤️ and God's Grace</p>
+                <p class="copyright">© 2026 Wedding Invitation</p>
+            </div>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
